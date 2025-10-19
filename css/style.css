@@ -1,0 +1,299 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+ul{
+    list-style: none;
+    width: 1000px;
+    margin: 0 auto;
+    padding: 10px;
+    font: 15px Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(51, 51, 51);
+}
+li{
+    display: inline-block;
+    padding-inline: 10px;
+}
+ul li:hover{
+    cursor: pointer;
+    color:rgb(88, 64, 37)
+}
+li:first-child{
+    color:blueviolet;
+    font: bold 20px Verdana, Geneva, Tahoma, sans-serif;
+}
+ul #log{
+    margin-left: 200px;
+}
+li:last-child{
+    color: white;
+    background-color: blueviolet;
+    border-radius: 40px;
+    padding: 10px 10px;
+    font-weight: bold;
+    font-size: 12px ;
+}
+li:last-child:hover{
+    cursor: pointer;
+    background-color: rgb(155, 81, 225);
+}
+
+li:last-child:active{
+    cursor:grab;
+    background-color: rgb(80, 222, 61);
+}
+li select{
+    border: 0;
+}
+
+/* ///////////////////////////////////////////////////// */
+
+
+.main{
+    margin-top: 50px;
+    margin-left: 200px;
+}
+.main-text{
+    float: left;
+    display: inline-block;
+    text-align: left;
+}
+.main-text p{
+    margin: 0px 10px;
+    line-height: 30px;
+}
+.main-text p:first-child{
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 10px;
+    color:#AF9894 ;
+}
+.main-text .betP{
+    font-size: 30px;
+    font-weight: bold;
+}
+.main-text #p3{
+    color: rgb(102, 102, 102);
+    font-size: 15px;
+}
+.main-img{
+    padding: 0;
+    float: left;
+    display: inline-block;
+    border-radius: 50px;
+}
+.main-btn{
+    display: inline-block;
+    text-align: center;
+    color: white;
+    background-color: blueviolet;
+    border-radius: 40px;
+    padding: 4px 15px;
+    font-weight: bold;
+    font-size: 12px ;
+}
+.main-btn:hover{
+    cursor: pointer;
+    background-color: rgb(155, 81, 225);
+}
+.main-btn:active{
+    cursor:grab;
+    background-color: rgb(80, 222, 61);
+}
+.clearfix{
+    clear: both;
+}
+/* ///////////////////////////////////////////////////// */
+
+.section-2{
+    margin-top: 40px;
+    text-align: center;
+}
+.section-2 h2{
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px 0px;
+    margin-bottom: 10px;
+}
+.section-2 p{
+    font-size: 13px;
+    color: rgb(102, 102, 102);
+    margin-bottom: 20px;
+}
+.secPartBox{
+    margin-left: 90px ;
+}
+.partion1{
+    float: left;
+    display: inline;
+}
+.partion2{
+    float: left;
+    display: inline;
+    margin: 0px 40px;
+}
+.partion3{
+    float: left;
+    display: inline;
+}
+.partBox h3{
+    font-size: 12px;
+    font-weight: 600;
+}
+.partBox p{
+    font-size: 10px;
+}
+.partBox .icon{
+    font-size: 25px;
+    color: #F5EFEB;
+    margin-bottom: 10px;
+    width: 40px;
+    height: 40px;
+    margin: 10px auto;
+    text-align: center;
+    background-color:#F5EFEB;
+    border-radius: 50%;
+}
+
+/* ///////////////////////////////////////////////////// */
+
+.section-3{
+    margin: 40px auto;
+    text-align: center;
+}
+.section-3 .secHead h2{
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px 0px;
+    margin-bottom: 10px;
+}
+.section-3 .secHead p{
+    font-size: 13px;
+    color: rgb(102, 102, 102);
+    margin-bottom: 20px;
+}
+.section-3 .secContent .secContent-haed{
+    margin-top: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 10px;
+    color:#AF9894 ;
+    padding: 20px 0px;
+}
+.section-3 .secContent .secContent-p1{
+    font-size: 16px;
+    font-weight: bold;
+    padding: 15px 0px;
+}
+.section-3 .secContent .secContent-haed-p2{
+    color: rgb(102, 102, 102);
+    font-size: 12px;
+    padding: 0px 0px 15px;
+}
+.section-3 .secContent .secContent-haed-btn{
+    display: inline-block;
+    text-align: center;
+    color: blueviolet;
+    border-radius: 40px;
+    font-size: 12px ;
+}
+.section-3 .secContent .secContent-haed-btn:hover{
+    cursor: pointer;
+    color: rgb(192, 157, 224);
+}
+.section-3 .secContent .secContent-haed-btn:active{
+    cursor:grab;
+    color: rgb(80, 222, 61);
+}
+.section-3 .content .secContent{
+    margin-left: 190px;
+    padding: 0px 20px;
+}
+.section-3 .content .secContent, .section-3 .content .sec-img  {
+    text-align: left;
+    float: left;
+    display: inline-block;
+}
+.section-3 .secFooter{
+    margin-top: 40px;
+}
+.section-3 .secFooter h2{
+    color: #E3A24B;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.section-3 .secFooter p{
+    font-size: 15px;
+    color: rgb(102, 102, 102);
+    margin-bottom: 20px;
+    padding-top: 10px;
+}
+
+/* ///////////////////////////////////////////////////// */
+
+.section-4{
+    background-color: #201445;
+    margin: 70px auto;
+    text-align: center;
+    width: 65%;
+    border-radius: 5px;
+    color: white;
+    padding: 30px 0px;
+}
+.section-4 h2{
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px 0px;
+    margin-bottom: 10px;
+}
+.section-4 p{
+    font-size: 13px;
+    color: #a19bae;
+    padding-bottom: 20px;          
+}
+.section-4 span{
+    color: white;
+    background-color: #9584C7;
+}
+.section-4 .sec-btn{
+    border-radius: 20px;
+    padding: 10px;
+}
+.section-4 .sec-btn:hover{
+    cursor: pointer;
+    background-color: rgb(155, 81, 225);
+}
+/* ///////////////////////////////////////////////////// */
+
+.footer{
+    background-color: #F5EFEB;
+    /* height: 200px; */
+    padding: 50px 230px;
+    
+}
+.footer p{
+    padding: 10px 0px;
+}
+.footer p a{
+    color: #705d50;
+    padding: 0px 5px;
+}
+.footer .footP{
+    margin-bottom: 20px;
+}
+.footer span , .footer span a{
+    font-size: 14px;
+    color: #705d50;
+}
+.footer span a{
+    padding: 0px 5px;
+}
+.footer a:hover{
+    cursor: pointer;
+    text-decoration: none;
+    color: #a48a78;
+}
